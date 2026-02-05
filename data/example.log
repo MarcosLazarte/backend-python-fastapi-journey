@@ -1,0 +1,7 @@
+INFO Usuario logueado correctamente
+INFO Inicio de proceso batch
+WARN Uso de memoria elevado
+ERROR Timeout al conectar con la base de datos
+INFO Reintento de conexión
+ERROR Falló autenticación
+INFO Proceso finalizado
